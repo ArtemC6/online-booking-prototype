@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Онлайн-запись</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav>
+      <a href="/">Онлайн-запись</a>
+      <a href="/admin">Администратору</a>
+      <a href="/my">Мои записи</a>
+      <a href="/mock">Webhook-журнал</a>
+    </nav>
+    <div id="session"></div>
+  </header>
+  <main>
+    <section class="card">
+      <h1>Онлайн-запись за пару минут</h1>
+      <p>Администратор регистрируется по телефону, задаёт рабочие дни и формат занятий и получает ссылку на свой календарь. Клиент открывает ссылку, выбирает время и записывается — тоже по телефону.</p>
+      <p class="muted">Прототип: код подтверждения всегда 0000, SMS не отправляются.</p>
+    </section>
+    <section class="card">
+      <h2>С чего начать</h2>
+      <ol>
+        <li><a href="/admin">Зарегистрируйтесь как администратор</a> и сохраните расписание — появится ссылка для клиентов.</li>
+        <li>Откройте ссылку в другом браузере или окне инкогнито и запишитесь как клиент.</li>
+        <li>В <a href="/my">личном кабинете</a> клиента видны все его записи у разных администраторов, их можно отменить.</li>
+        <li>В <a href="/mock">журнале webhook</a> видно, какие события ушли во внешнюю систему.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
